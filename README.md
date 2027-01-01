@@ -1,4 +1,4 @@
-[![Better Call Soul! · AI Agents & LLMs · 1336849478@qq.com](./soul-cartoon.png)](mailto:1336849478@qq.com)
+[![Better Call Soul! · AI Agents & LLMs · 1336849478@qq.com](./soul-mochi.png)](mailto:1336849478@qq.com)
 
 嗨，我是 **Soul**，人工智能专业在读，最近迷上了 **AI Agent 和大语言模型（LLM）**。
 
