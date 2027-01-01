@@ -1,6 +1,10 @@
-![h84nr774d5-coder · AI student · Exploring math through motion](./orbit.svg)
+[![Better Call Soul! · AI Agents & LLMs · 1336849478@qq.com](./better-call-soul.png)](mailto:1336849478@qq.com)
 
-你好，我是一名人工智能专业的学生。我有各种各样的奇思妙想和神奇灵感，也喜欢把抽象的数学问题做成能亲手操作的小实验。
+嗨，我是 **Soul**，人工智能专业在读，最近迷上了 **AI Agent 和大语言模型（LLM）**。
+
+我的脑子里常年开着 99 个标签页，里面全是奇思妙想。说不定有一个，正好想到你心里去了。
+
+**正在寻找伯乐。** 如果你看完某个点子也想说「这玩意儿真能做出来吗？」——[给我发封邮件](mailto:1336849478@qq.com)，咱们试试。
 
 ## 星识 · Knowledge Cosmos
 
