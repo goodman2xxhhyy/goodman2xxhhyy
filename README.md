@@ -1,6 +1,6 @@
 ![h84nr774d5-coder · AI student · Exploring math through motion](./orbit.svg)
 
-你好，我是一名人工智能专业的学生。我喜欢宇宙，也喜欢把抽象的数学问题做成能亲手操作的小实验。
+你好，我是一名人工智能专业的学生。我有各种各样的奇思妙想和神奇灵感，也喜欢把抽象的数学问题做成能亲手操作的小实验。
 
 ## 星识 · Knowledge Cosmos
 
