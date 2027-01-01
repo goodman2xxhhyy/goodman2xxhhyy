@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="34" viewBox="0 0 119 34" role="img" aria-label="JavaScript">
+<title>JavaScript</title>
+<rect x="3" y="4" width="115" height="29" rx="6" fill="#15120e" stroke="#fff5d7"/>
+<rect x="1" y="1" width="114" height="29" rx="5" fill="#c51218" stroke="#15120e" stroke-width="2"/>
+<path transform="translate(9 6.5) scale(.75)" d="M3 3H21V21H3Z M11 9V16Q11 20 7 17M19 10C16 7 12 11 17 13S19 20 14 17" stroke="#fff9e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="33" y="20.5" fill="#fff9e6" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14">JavaScript</text>
+</svg>

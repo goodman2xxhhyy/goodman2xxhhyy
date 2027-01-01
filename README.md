@@ -6,6 +6,24 @@
 
 **正在寻找伯乐。** 如果你看完某个点子也想说「这玩意儿真能做出来吗？」——[给我发封邮件](mailto:1336849478@qq.com)，咱们试试。
 
+### 🕶️ 我的作案工具
+
+![Python](./badges/python.svg)
+![JavaScript](./badges/javascript.svg)
+![Three.js](./badges/three-js.svg)
+![HTML](./badges/html.svg)
+![CSS](./badges/css.svg)
+![Git](./badges/git.svg)
+![GitHub](./badges/github.svg)
+
+### 🧪 最近在捣鼓什么
+
+![LLM](./badges/llm.svg)
+![AI Agents](./badges/ai-agents.svg)
+![RAG](./badges/rag.svg)
+![LangChain](./badges/langchain.svg)
+![PyTorch](./badges/pytorch.svg)
+
 ## 星识 · Knowledge Cosmos
 
 **如果每个知识点都是一颗星球，你会先去哪里？**

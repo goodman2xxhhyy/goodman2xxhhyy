@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="34" viewBox="0 0 78 34" role="img" aria-label="LLM">
+<title>LLM</title>
+<rect x="3" y="4" width="74" height="29" rx="6" fill="#15120e" stroke="#fff5d7"/>
+<rect x="1" y="1" width="73" height="29" rx="5" fill="#c51218" stroke="#15120e" stroke-width="2"/>
+<path transform="translate(9 6.5) scale(.75)" d="M2 4H22V17H10L5 21V17H2Z M6 9H18M6 13H14" stroke="#fff9e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="33" y="20.5" fill="#fff9e6" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14">LLM</text>
+</svg>
