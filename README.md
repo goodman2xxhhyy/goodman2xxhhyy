@@ -30,9 +30,9 @@
 
 我把高等数学的 12 个章节、73 个知识节点放进了一张三维星图。点击星球可以看公式、记笔记，也可以跟着一艘失去速度信号的探测器，重新发现微积分。
 
-[**进入知识宇宙 ↗**](https://goodman2xxhhyy.github.io/-Knowledge-Cosmos/)　 ·　 [查看项目源码](https://github.com/goodman2xxhhyy/-Knowledge-Cosmos)　 ·　 [告诉我你的体验](https://github.com/goodman2xxhhyy/-Knowledge-Cosmos/issues)
+[**进入知识宇宙 ↗**](https://bestman2ai.github.io/-Knowledge-Cosmos/)　 ·　 [查看项目源码](https://github.com/bestman2AI/-Knowledge-Cosmos)　 ·　 [告诉我你的体验](https://github.com/bestman2AI/-Knowledge-Cosmos/issues)
 
-[![星识的飞行实验。拖动时间间隔，观察平均速度怎样逼近瞬时速度。](https://raw.githubusercontent.com/goodman2xxhhyy/-Knowledge-Cosmos/b1802d31144730db1948c9b510687618a738480a/docs/flight.png)](https://goodman2xxhhyy.github.io/-Knowledge-Cosmos/)
+[![星识的飞行实验。拖动时间间隔，观察平均速度怎样逼近瞬时速度。](https://raw.githubusercontent.com/bestman2AI/-Knowledge-Cosmos/b1802d31144730db1948c9b510687618a738480a/docs/flight.png)](https://bestman2ai.github.io/-Knowledge-Cosmos/)
 
 ### 从飞行记录到一条切线
 
@@ -45,8 +45,8 @@
 
 | 我在项目里做的事 | 用到的工具 | 代码 |
 | --- | --- | --- |
-| 让行星绕恒星运行，镜头跟随选中的星体 | JavaScript · Three.js | [星图渲染](https://github.com/goodman2xxhhyy/-Knowledge-Cosmos/blob/main/src/main.js) |
-| 让飞船、曲线和读数随滑块同步变化 | JavaScript · SVG | [飞行实验](https://github.com/goodman2xxhhyy/-Knowledge-Cosmos/blob/main/src/lesson.js) |
-| 给不同的星球生成表面纹理 | Python · NumPy · SciPy | [纹理生成](https://github.com/goodman2xxhhyy/-Knowledge-Cosmos/blob/main/src/maps.py) |
+| 让行星绕恒星运行，镜头跟随选中的星体 | JavaScript · Three.js | [星图渲染](https://github.com/bestman2AI/-Knowledge-Cosmos/blob/main/src/main.js) |
+| 让飞船、曲线和读数随滑块同步变化 | JavaScript · SVG | [飞行实验](https://github.com/bestman2AI/-Knowledge-Cosmos/blob/main/src/lesson.js) |
+| 给不同的星球生成表面纹理 | Python · NumPy · SciPy | [纹理生成](https://github.com/bestman2AI/-Knowledge-Cosmos/blob/main/src/maps.py) |
 
 </details>
